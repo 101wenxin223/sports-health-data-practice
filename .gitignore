@@ -1,0 +1,17 @@
+# 数据文件不入库：UCI HAR 原始数据体积大且本身公开，需要时可自行下载
+*.txt
+!README.md
+!requirements.txt
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# 环境与系统文件
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+
+# 图表保留在仓库里，方便直接查看
